@@ -1,4 +1,4 @@
-# Cracking Station ©exploitcartel
+# Cracking Station ©Edison_Plaku
 # Single-file Python GUI hash cracker (educational / lab use)
 # Requirements: Python 3.x (no external libraries)
 
@@ -46,7 +46,7 @@ def hash_word(word, algo):
 class CrackingStation(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("Cracking Station ©exploitcartel")
+        self.title("Cracking Station ©Edison_Plaku")
         self.geometry("1200x700")
         self.configure(bg="#0b1020")
         self._setup_style()
