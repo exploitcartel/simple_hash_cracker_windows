@@ -18,7 +18,7 @@
 
 # 🔐 Cracking Station — Hash Cracker
 
-**© Edison Plaku — EXPLOITCARTEL**
+**© EXPLOITCARTEL**
 
 [![Release](https://img.shields.io/badge/Release-v1.0-red?style=for-the-badge&logo=github)](/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2064bit-0078D6?style=for-the-badge&logo=windows)](/)
@@ -104,7 +104,7 @@ You provide:  5f4dcc3b5aa765d61d8327deb882cf99
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│  🔐  CRACKING STATION  v1.0  © Edison Plaku                 │
+│  🔐  CRACKING STATION  v1.0  © exploitcartel                 │
 ├───────────────────────────┬─────────────────────────────────┤
 │  Hash Input               │  Rezultatet                     │
 │  [___________________]    │  # │ Hash │ Password │ Algo │ ms│
@@ -176,7 +176,7 @@ EDUCATIONAL USE ONLY
 
 <div align="center">
 
-**© Edison Plaku 2026 — EXPLOITCARTEL**
+**© exploitcartel 2026 — EXPLOITCARTEL**
 
 *Security Research & Education*
 
